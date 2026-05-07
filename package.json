@@ -1,0 +1,27 @@
+{
+  "name": "medicine-supply-chain-truffle",
+  "version": "1.0.0",
+  "description": "Beginner-friendly Ethereum medicine supply chain tracking project using Solidity, Truffle, and Ganache.",
+  "main": "truffle-config.js",
+  "scripts": {
+    "ganache": "ganache --wallet.totalAccounts 10 --server.host 0.0.0.0 --server.port 7545",
+    "compile": "truffle compile",
+    "migrate": "truffle migrate --network development",
+    "test": "truffle test --network development",
+    "reset": "truffle migrate --reset --network development"
+  },
+  "keywords": [
+    "ethereum",
+    "solidity",
+    "truffle",
+    "ganache",
+    "supply-chain",
+    "medicine"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "ganache": "^7.9.2",
+    "truffle": "^5.11.5"
+  }
+}

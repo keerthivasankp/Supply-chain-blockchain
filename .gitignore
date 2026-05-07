@@ -1,0 +1,13 @@
+# Node modules installed via npm.
+node_modules/
+
+# Truffle build artifacts.
+build/
+
+# Logs.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files.
+.env
