@@ -8,7 +8,7 @@ module.exports = {
   },
   compilers: {
     solc: {
-      version: "^0.8.0",      // Fetch exact version from solc-bin (default: truffle's version)
+      version: "0.8.19",      // Lock to 0.8.19 to prevent PUSH0 invalid opcode error in Ganache
     }
   }
 };
